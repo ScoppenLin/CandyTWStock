@@ -1,4 +1,15 @@
 ﻿timestamp,symbol,stage,reason
-2026-11-27 19:23:48,1441,technical_screening,股價資料筆數不足，無法計算指標
-2026-11-27 19:24:52,7710,technical_screening,股價資料筆數不足，無法計算指標
-2026-11-27 19:24:52,7867,technical_screening,股價資料筆數不足，無法計算指標
+2026-11-30 23:13:14,7710,technical_screening,股價資料筆數不足，無法計算指標
+2026-11-30 23:13:14,7867,technical_screening,股價資料筆數不足，無法計算指標
+2026-11-30 23:14:34,上市,fetch_institutional_data,"2026-11-28: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=15)"
+2026-11-30 23:15:02,上市,fetch_institutional_data,"2026-11-17: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=15)"
+2026-11-30 23:15:20,上市,fetch_institutional_data,"2026-11-14: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=15)"
+2026-11-30 23:15:37,上市,fetch_institutional_data,"2026-11-12: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=15)"
+2026-11-30 23:15:52,上市,fetch_institutional_data,"2026-11-11: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=15)"
+2026-11-30 23:16:09,上市,fetch_institutional_data,"2026-11-09: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=15)"
+2026-11-30 23:16:26,上市,fetch_institutional_data,"2026-11-07: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=15)"
+2026-11-30 23:16:45,上市,fetch_institutional_data,"2026-11-03: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=15)"
+2026-11-30 23:17:05,上市,fetch_institutional_data,"2026-10-31: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=15)"
+2026-11-30 23:17:20,上市,fetch_institutional_data,"2026-10-30: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=15)"
+2026-11-30 23:17:36,上市,fetch_institutional_data,"2026-10-29: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=15)"
+2026-11-30 23:17:36,上市,fetch_institutional_data,連續抓取失敗，停止此市場法人資料抓取
