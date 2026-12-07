@@ -1,3 +1,10 @@
 ﻿timestamp,symbol,stage,reason
-2026-12-04 18:51:35,7710,technical_screening,股價資料筆數不足，無法計算指標
-2026-12-04 18:51:35,7867,technical_screening,股價資料筆數不足，無法計算指標
+2026-12-07 23:42:00,7710,technical_screening,股價資料筆數不足，無法計算指標
+2026-12-07 23:42:00,7867,technical_screening,股價資料筆數不足，無法計算指標
+2026-12-07 23:43:12,上市,fetch_institutional_data,"2026-12-06: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=15)"
+2026-12-07 23:43:34,上市,fetch_institutional_data,"2026-11-29: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=15)"
+2026-12-07 23:43:50,上市,fetch_institutional_data,"2026-11-28: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=15)"
+2026-12-07 23:44:09,上市,fetch_institutional_data,"2026-11-24: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=15)"
+2026-12-07 23:44:25,上市,fetch_institutional_data,"2026-11-23: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=15)"
+2026-12-07 23:44:41,上市,fetch_institutional_data,"2026-11-22: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=15)"
+2026-12-07 23:44:41,上市,fetch_institutional_data,連續抓取失敗，停止此市場法人資料抓取
