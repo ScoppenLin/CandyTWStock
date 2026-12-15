@@ -1,3 +1,11 @@
 ﻿timestamp,symbol,stage,reason
-2026-12-12 03:07:07,7710,technical_screening,股價資料筆數不足，無法計算指標
-2026-12-12 03:07:07,7867,technical_screening,股價資料筆數不足，無法計算指標
+2026-12-15 07:26:31,1218,technical_screening,股價資料筆數不足，無法計算指標
+2026-12-15 07:27:03,7710,technical_screening,股價資料筆數不足，無法計算指標
+2026-12-15 07:27:03,7867,technical_screening,股價資料筆數不足，無法計算指標
+2026-12-15 07:29:32,上櫃,fetch_institutional_data,"2026-12-04: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+2026-12-15 07:30:01,上櫃,fetch_institutional_data,"2026-12-01: HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out. (read timeout=15)"
+2026-12-15 07:30:14,上櫃,fetch_institutional_data,"2026-11-30: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+2026-12-15 07:30:48,上櫃,fetch_institutional_data,"2026-11-24: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+2026-12-15 07:31:04,上櫃,fetch_institutional_data,"2026-11-23: HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out. (read timeout=15)"
+2026-12-15 07:31:19,上櫃,fetch_institutional_data,"2026-11-22: HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out. (read timeout=15)"
+2026-12-15 07:31:19,上櫃,fetch_institutional_data,連續抓取失敗，停止此市場法人資料抓取
