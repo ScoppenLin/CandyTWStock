@@ -1,7 +1,2 @@
 ﻿timestamp,symbol,stage,reason
-2026-12-16 04:42:06,7710,technical_screening,股價資料筆數不足，無法計算指標
-2026-12-16 04:42:06,7867,technical_screening,股價資料筆數不足，無法計算指標
-2026-12-16 04:44:05,上櫃,fetch_institutional_data,"2026-12-14: HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out. (read timeout=15)"
-2026-12-16 04:44:42,上櫃,fetch_institutional_data,"2026-12-08: HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out."
-2026-12-16 04:44:57,上櫃,fetch_institutional_data,"2026-12-07: HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out. (read timeout=15)"
-2026-12-16 04:45:25,上櫃,fetch_institutional_data,"2026-12-04: HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out."
+2026-12-16 19:49:50,ALL,daily_cache,使用今日快取結果，略過股票資料與法人資料抓取
